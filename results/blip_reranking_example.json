@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/111085122871_2.JPG",
+    "abs_path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/111085122871_2.JPG",
+    "image_distance": 0.07366695255041122,
+    "text_sim": 1.0,
+    "combined_score": 0.948433133214712,
+    "description": "a green bike"
+  },
+  {
+    "path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/111085122871_1.JPG",
+    "abs_path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/111085122871_1.JPG",
+    "image_distance": 0.14466418325901031,
+    "text_sim": 1.0,
+    "combined_score": 0.8987350717186928,
+    "description": "a green bike"
+  },
+  {
+    "path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121693473994_0.JPG",
+    "abs_path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121693473994_0.JPG",
+    "image_distance": 0.15376320481300354,
+    "text_sim": 0.5,
+    "combined_score": 0.7423657566308975,
+    "description": "a yellow bike"
+  },
+  {
+    "path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121693474773_2.JPG",
+    "abs_path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121693474773_2.JPG",
+    "image_distance": 0.10484053194522858,
+    "text_sim": 0.375,
+    "combined_score": 0.73911162763834,
+    "description": "a green bike with white wheels and a white seat"
+  },
+  {
+    "path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121104021310_0.JPG",
+    "abs_path": "/home/turin/Портфолио/image-search-project/data/raw/online_products/bicycle_final/121104021310_0.JPG",
+    "image_distance": 0.15850959718227386,
+    "text_sim": 0.5,
+    "combined_score": 0.7390432819724083,
+    "description": "a purple bike"
+  }
+]
